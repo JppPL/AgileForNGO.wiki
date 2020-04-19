@@ -8,5 +8,5 @@ here will be link for first released english version
 PL
 Nie wiem czy kiedykolwiek pojawi się tu prawdziwy kod.
 ale wiem że łatwo będzie mi pisać w tej wiki.
-zobacz aktualny stan prac pod mainPL
+zobacz aktualny stan prac: [MainPL](https://github.com/JppPL/AgileForNGO/wiki/MainPL) 
 
