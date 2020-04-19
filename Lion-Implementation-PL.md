@@ -1,0 +1,34 @@
+# Lion - Lew
+Implemenntacja w komendzie Mazowieckiej Chorągwi Harcerzy.
+
+## kontekst:
+zespół 10 wolonatairuszy, studentów i młodych pracowników poświęcających swój czas koordynowaniu pracy około 60 jednostek - drużyn harcerskich. Praca komendy nie polega na bezpośrednim prowadzeniu drużyn, ale na wspieraniu - kształceniu liderów, nadzorze organizacyjnym i w małej cześci gospodarczym. struktra organizacji zakłąda jeszcze pośredni poziom między chorągwią a drużyną - hufiec, który ma 3-10 drużyn ze sobą. w zespole istnieją specjalizacje - rozne typy druzyn jak zuchy, harcerze i wedrownicy, oraz inne funkcje np. szef - komendant, szef szkoly instruktorow (ksztalcenie) i inni.
+
+## cele
+realna realizacja zmian przy zabezpieczeniu utrzymania organizacji
+
+## zespół
+pracuje ze sobą od roku w cylku codwutygodniowych spotkań na żywo, podziela podejście ale miał problem z zdefiniowaniem zadań i poczuciem osiągania wiekszego celu. relacje są zbudowane
+
+##narzędzia
+- trello free
+- webwhiteboard
+- google meet &skype & messenger
+
+## terminarz
+18/04/2020 rozpoczeto prace z Trello
+26/04/2020 pierwsze spotkanie cykliczne
+5/04/2020 warsztat kwartalny nr 1
+8/04/2020 cyklicze nr2
+23/04/2020 cykliczne nr 3 planowane
+5/04/2020
+
+## refleksje
+19-04-2020 
+zespol jest w miare interdysyplinarne ale poki co przywiazany do swoich pozycji i zadan.
+istnieje w zespole obawa przepracowania i poczucie ze trzeba dbać o ngo-life balance
+brak okreslonych celow zepsolo - moze trzeba wprowadzic myslenei hipotezami i OKR
+nie ma wyznaczacza celow -  caly zepsol uklada wiec brak troche kierunku i decydenta - moze trzeba komendanta w to barddziej ubrać
+
+## retro
+
