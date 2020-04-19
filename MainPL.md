@@ -14,13 +14,13 @@ na początku i końcu iteracji zespół powinien spotkać się w celu - podsumow
 ### - planowanie kwartalne -
  raz na kwartal zespol urzadza sobie kilkugodzinna sesje precyzyujace cele w pwerpsektywie kwartaluy. jesli czas starczy, okresla co powinno zdarzyc sie w poszczegolnych iteracjach i to zapisuje w tablicy wizualizacyjny i dokumencie celow. Cele wynikają z konsultacji w ramach review kwartalnego z interesariuszami i są publikowane
 ### - tablica wizualizująca 
-- wybrany przez zespół sposób wizualizacji planu na najbliższą iteracji. Widoczny online dla członków zespołu, używany zęby odnaczyć postep - moze to być np. dokument word, albo tablica Kanbanowa. Wydzielone zadania z obszaru utrzymania i obszaru zmiany.
+wybrany przez zespół sposób wizualizacji planu na najbliższą iteracji. Widoczny online dla członków zespołu, używany zęby odnaczyć postep - moze to być np. dokument word, albo tablica Kanbanowa. Wydzielone zadania z obszaru utrzymania i obszaru zmiany.
 ### - obszar utrzymania i obszar zmiany 
--  organizacje jeśli nie są efemeryczne muszą realizowac pewne stałe procesy (np. sprawozdania roczne, organizacja wyjazdów itp). czynności cykliczne i powtarzalne ktore sa potrzebne zeby organizacja spelniala wymogi prawne (rozliczenie roczne)  lub merytoryczne (organizacja treningow dla klubu pilkarskiego). Te powinny być wykonywane, dopiero gdy pozotaje miejsce (pojemnosc) mozna zabrac sie za realziacje zadan z obszaru zmiany, czyli rozwoju, nowych akcji, projektow, pomyslow i procesów. Prioryttem jest tu stablinosc organizacji. Zespoł powinien sam okresli co anlezy do obszaru utrzymania  a co do obszaru zmiany
+organizacje jeśli nie są efemeryczne muszą realizowac pewne stałe procesy (np. sprawozdania roczne, organizacja wyjazdów itp). czynności cykliczne i powtarzalne ktore sa potrzebne zeby organizacja spelniala wymogi prawne (rozliczenie roczne)  lub merytoryczne (organizacja treningow dla klubu pilkarskiego). Te powinny być wykonywane, dopiero gdy pozotaje miejsce (pojemnosc) mozna zabrac sie za realziacje zadan z obszaru zmiany, czyli rozwoju, nowych akcji, projektow, pomyslow i procesów. Prioryttem jest tu stablinosc organizacji. Zespoł powinien sam okresli co anlezy do obszaru utrzymania  a co do obszaru zmiany
 ### - review kwartalne z interesariuszami -
  blisko konca kwartalu, zespol powinien zorganizowac otwarte spotkanie interstariszu -  czlonkow stowarzyszenia ludzi zainteresowanych praca, tak by zaprezentowac wyniki pracy, poprosic o infromacje zwrotną i zebrać ja jako wkald do celow na najblziszy kwartal. Jesli interesariuszy jest duzo mozna zorganizowac spotkanie online lub umozliwic konsultacje celow i wykonniapoprzez internet.
 ###   - retrospektywa kwartalna  -
- po spotkaniu z interesariuszami a przed planowaniem kwartalnym zespol powinnien przenalaizowac swoja rpace z kwartalu i wprowadzic zmiany do sposobu dzialamia wynikajace z wyciagnietych wnioskow.   
+po spotkaniu z interesariuszami a przed planowaniem kwartalnym zespol powinnien przenalaizowac swoja rpace z kwartalu i wprowadzic zmiany do sposobu dzialamia wynikajace z wyciagnietych wnioskow.   
 
 ## Schemat i czasochlonosc zadan (wariant dwutygodniowych iteracji)
 
