@@ -30,5 +30,8 @@ istnieje w zespole obawa przepracowania i poczucie ze trzeba dbać o ngo-life ba
 brak okreslonych celow zepsolo - moze trzeba wprowadzic myslenei hipotezami i OKR
 nie ma wyznaczacza celow -  caly zepsol uklada wiec brak troche kierunku i decydenta - moze trzeba komendanta w to barddziej ubrać
 
+23-04-2020
+piersze sprzatanie wykoanne przez czlonka zespolu. dyksusje sa i sa potrzebne. pewnie reguly grupy juz sa przypominane przez zespol, poczucie wspolnoty coagle silne, nowy czlowiek nie zaburzyl dynamiki, choc widac ze kuciak wciaz wstepuje na wartosci zespolu
+
 ## retro
 
