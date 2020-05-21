@@ -8,7 +8,7 @@ zespół 10 wolonatairuszy, studentów i młodych pracowników poświęcających
 realna realizacja zmian przy zabezpieczeniu utrzymania organizacji
 
 ## zespół
-pracuje ze sobą od roku w cylku codwutygodniowych spotkań na żywo, podziela podejście ale miał problem z zdefiniowaniem zadań i poczuciem osiągania wiekszego celu. relacje są zbudowane
+pracuje ze sobą od roku w cyklu codwutygodniowych spotkań na żywo, podziela podejście ale miał problem z zdefiniowaniem zadań i poczuciem osiągania większego celu. relacje są zbudowane
 
 ##narzędzia
 - trello free
@@ -21,7 +21,7 @@ pracuje ze sobą od roku w cylku codwutygodniowych spotkań na żywo, podziela p
 5/04/2020 warsztat kwartalny nr 1
 8/04/2020 cyklicze nr2
 23/04/2020 cykliczne nr 3 planowane
-5/04/2020
+5/04/2020 
 
 ## refleksje
 19-04-2020 
@@ -32,6 +32,9 @@ nie ma wyznaczacza celow -  caly zepsol uklada wiec brak troche kierunku i decyd
 
 23-04-2020
 piersze sprzatanie wykoanne przez czlonka zespolu. dyksusje sa i sa potrzebne. pewnie reguly grupy juz sa przypominane przez zespol, poczucie wspolnoty coagle silne, nowy czlowiek nie zaburzyl dynamiki, choc widac ze kuciak wciaz wstepuje na wartosci zespolu
+
+21-05-2020
+pandemia powoduje ze ludzie przestawili sie w calosci na spotkania zdalne. zespol jest w stanie sam prowadzic spotkanie. woebc braku celow strategicznych sami wymyslaja incijatywy, + pojawia sie planowanie strategiczne od dolu. w kolejnym kwartale trzeba by te cele przekuc w forme tablciy i rpzliczac sie z jej wykoniania. jestem coraz mniej potrzebny. nie wszyscy maja jeszcze nawyk wykonywania i sprawdzenia zadan
 
 ## retro
 
