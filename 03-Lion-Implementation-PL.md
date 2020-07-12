@@ -39,5 +39,8 @@ pandemia powoduje ze ludzie przestawili sie w calosci na spotkania zdalne. zespo
 5-06-2020
 spotkania idą dość sprawnie, jest pewien brak wpsolnych warotsic do rozmowy ale za to pojawiaja sie idee i dostarczanie tak jak powinno byc. nie wszystkie zadania sa realziwoane i teraz jest ich coraz mniej - wazne jest to ze idzie do przodu. niedlugo wracamy do spotkan na zywo, zobaczymy jak one mogą wyjść. okazuje sie ze nie wszystko co robimy jest odziwecirdlowen na tablicy (chociaz probujemy) i chyba tez ywlgada to motywujaco dla ludzi (tyle zadan przerobionych). fajne są tez memiki z komendy
 
+12-07-2020
+spotkania dzieja sie same, formula sprawdzila sie tez w spotkaniu na zywo. przed nami planwoanie kwartalne, zoabczymy ajk to wyjdzie. w tej chwili moja obecnosc nie jest tak bardzo potrzebna, pewnie przyda sie na planowaniu kwartalnym. tkwi w czesci z nas wciaz mentalnosc pchania zadan, ale powoli sie z tego leczymy
+
 ## retro
 
